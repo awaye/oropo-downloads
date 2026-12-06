@@ -10,8 +10,8 @@ Oropo means "speak" in Yoruba.
 
 ## Download
 
-- Mac (Apple Silicon, macOS 13 or newer): [Oropo-mac.dmg](https://github.com/awaye/oropo/releases/latest/download/Oropo-mac.dmg)
-- Windows 10 or 11 (64-bit): [Oropo-windows-setup.exe](https://github.com/awaye/oropo/releases/latest/download/Oropo-windows-setup.exe)
+- Mac (Apple Silicon, macOS 13 or newer): [Oropo-mac.dmg](https://github.com/awaye/oropo-downloads/releases/latest/download/Oropo-mac.dmg)
+- Windows 10 or 11 (64-bit): [Oropo-windows-setup.exe](https://github.com/awaye/oropo-downloads/releases/latest/download/Oropo-windows-setup.exe)
 
 ## First open
 
